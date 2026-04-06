@@ -1,0 +1,5 @@
+flask>=3.0
+pymysql>=1.1
+requests>=2.31
+telethon>=1.36
+cryptg>=0.4
